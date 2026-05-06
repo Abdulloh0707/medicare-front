@@ -2,7 +2,7 @@ import React, { useEffect } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import axios from "axios";
 
-const API_BASE = "http://localhost:4000";
+const API_BASE = "https://medicare-m5fx.onrender.com";
 
 const VerifyServicePaymentPage = () => {
   const location = useLocation();
@@ -39,7 +39,7 @@ const VerifyServicePaymentPage = () => {
           {
             params: { session_id: sessionId },
             timeout: 15000,
-          }
+          },
         );
 
         if (cancelled) return;
